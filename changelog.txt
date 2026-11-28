@@ -1,0 +1,4 @@
+v2.8.0:
+- Initial release on GPL license
+- Added support for PHP 8.6
+- Added option for delete backup instance

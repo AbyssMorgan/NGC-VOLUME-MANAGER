@@ -52,6 +52,7 @@ final class BackupEditConfig extends Tool {
 			$this->core->clear(true);
 			$profiles = [];
 			$data_table = [];
+			$options = [];
 			$id = 0;
 
 			$files = $this->core->get_files($this->core->path_config_backup, ['ini']);
@@ -72,7 +73,8 @@ final class BackupEditConfig extends Tool {
 			}
 			unset($files, $file);
 			
-			$data_table[] = ["+", "- Create new"];
+			$data_table[] = ["+", "- Create"];
+			$data_table[] = ["-", "- Delete"];
 
 			$this->core->echo("Profiles:");
 			$this->core->print_data_table($this->core->get_data_table($data_table));
@@ -81,7 +83,7 @@ final class BackupEditConfig extends Tool {
 			while(true){
 				$action = $this->core->get_input("Profile: ");
 				if($action == '#') break 2;
-				if($action == '+') break 1;
+				if($action == '+' || $action == '-') break 1;
 				if(!isset($options[$action])) continue 1;
 				break 1;
 			}
@@ -109,6 +111,38 @@ final class BackupEditConfig extends Tool {
 					$backup_config->save();
 					break;
 				}
+			} elseif($action == '-'){
+				while(true){
+					$this->core->clear(true);
+
+					$id = 0;
+					$options = [];
+					$data_table = [];
+
+					$files = $this->core->get_files($this->core->path_config_backup, ['ini']);
+					foreach($files as $file){
+						$ini = new IniFile($file);
+						$label = $ini->get('NGC_VM_BACKUP_NAME', 'Unknown');
+						if(\is_null($label)) continue;
+						$data_table[] = [$id, "- $label", "\"$file\""];
+						$options[$id] = $file;
+						$id++;
+					}
+					unset($files, $file);
+
+					$this->core->echo("Profiles:");
+					$this->core->print_data_table($this->core->get_data_table($data_table));
+					$this->core->echo();
+
+					$action = $this->core->get_input("Profile to delete: ");
+					if($action == '#') break 1;
+					if(!isset($options[$action])) continue 1;
+					if($this->core->get_confirm("Do you want delete \"$options[$action]\" (Y/N): ")){
+						$this->core->delete($options[$action]);
+					}
+					break 1;
+				}
+				continue;
 			} else {
 				$backup_config_path = $options[$action]['path'];
 				$backup_config = $options[$action]['config'];
