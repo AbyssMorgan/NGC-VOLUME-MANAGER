@@ -1,4 +1,4 @@
-## NGC-TOOLKIT
+## NGC-VOLUME-MANAGER
 
 NGC Volume Manager can be run as a command-line program on Windows / Linux / MacOS.
 
