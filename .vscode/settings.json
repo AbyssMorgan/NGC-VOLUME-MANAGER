@@ -1,0 +1,42 @@
+{
+	"files.associations": {
+		"*.ngcs": "php",
+	},
+	"files.eol": "\n",
+	"editor.insertSpaces": false,
+	"editor.detectIndentation": false,
+	"search.exclude": {
+		"Build" : true,
+		"includes/data" : true
+	},
+	"files.exclude" : {
+		"Build" : true,
+		"includes/data" : true
+	},
+	"php.stubs": [
+		"network",
+		"calendar",
+		"ctype",
+		"curl",
+		"fileinfo",
+		"filesystem",
+		"filter",
+		"hash",
+		"info",
+		"intl",
+		"json",
+		"mbstring",
+		"openssl",
+		"pcre",
+		"pdo",
+		"random",
+		"readline",
+		"spl",
+		"url",
+		"zlib"
+	],
+	"php.version": "8.5",
+	"php.problems.exclude": {
+		"*": [7103]
+	}
+}

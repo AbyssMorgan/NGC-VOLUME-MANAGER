@@ -1,0 +1,24 @@
+Name                     | CLI | Interactive | Response |
+BackupCompact            | YES | YES         | STREAM   |
+BackupEditConfig         | NO  | YES         |          |
+BackupGetList            | YES | YES         | JSON     |
+BackupMake               | YES | YES         | STREAM   |
+BackupSendStatus         | YES | YES         |          |
+BackupStatistic          | YES | YES         | JSON     |
+GeneralAbortOperation    | YES | YES         | JSON     |
+GeneralEditConfig        | NO  | YES         |          |
+GeneralGetOperationsList | YES | YES         | JSON     |
+VolumeCheckDuplicates    | YES | YES         | STREAM   |
+VolumeCleanupTrash       | YES | YES         | JSON     |
+VolumeDataCopy           | YES | YES         | STREAM   |
+VolumeDataMove           | YES | YES         | STREAM   |
+VolumeEditConfig         | NO  | YES         |          |
+VolumeGetList            | YES | YES         | JSON     |
+VolumeGetPath            | YES | NO          | JSON     |
+VolumeIdentify           | YES | NO          | JSON     |
+VolumeRegister           | NO  | YES         |          |
+VolumeSendStatus         | YES | YES         | JSON     |
+VolumeStatistic          | YES | YES         | JSON     |
+VolumeStatisticOffline   | YES | YES         | JSON     |
+VolumeUpdateMeta         | YES | YES         | STREAM   |
+VolumeValidateFiles      | YES | YES         | STREAM   |
