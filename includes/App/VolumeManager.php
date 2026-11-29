@@ -229,7 +229,7 @@ final class VolumeManager extends Core {
 
 		$this->config_default->update($config_system->get_all());
 
-		$this->logo = "\r\n$this->app_name v$this->version by Abyss Morgan (abyssmorgan@proton.me)\r\n";
+		$this->logo = "\r\n$this->app_name v$this->version by Abyss Morgan\r\n";
 		$changed = false;
 
 		if(!\file_exists($this->app_data)){
