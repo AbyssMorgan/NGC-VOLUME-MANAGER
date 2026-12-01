@@ -35,7 +35,7 @@
 		"url",
 		"zlib"
 	],
-	"php.version": "8.5",
+	"php.version": "8.6",
 	"php.problems.exclude": {
 		"*": [7103]
 	}
