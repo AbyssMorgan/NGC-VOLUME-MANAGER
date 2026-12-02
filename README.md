@@ -3,8 +3,8 @@
 NGC Volume Manager can be run as a command-line program on Windows / Linux / MacOS.
 
 #### Functionality and how to use
-- [How to install](https://gitea.contumelia.pl/NGC/NGC-VOLUME-MANAGER/wiki/general-install)
-- [Wiki](https://gitea.contumelia.pl/NGC/NGC-VOLUME-MANAGER/wiki)
+- [How to install](https://github.com/AbyssMorgan/NGC-VOLUME-MANAGER/wiki/general-install)
+- [Wiki](https://github.com/AbyssMorgan/NGC-VOLUME-MANAGER/wiki)
 
 #### Requirements (Windows)
 - Operating system: Windows 7, 8, 8.1, 10, 11
