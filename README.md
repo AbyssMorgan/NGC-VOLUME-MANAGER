@@ -12,4 +12,4 @@ NGC Volume Manager can be run as a command-line program on Windows / Linux / Mac
 - NGC UTILITIES v1.5.0
 
 #### Requirements (Linux)
-- PHP 8.4 - 8.6 with extensions: php8.6-cli, php8.6-mbstring, php8.6-readline, php8.6-curl, php8.6-sqlite3, php8.6-fileinfo
+- PHP 8.4 - 8.6 with extensions: php8.6-cli, php8.6-mbstring, php8.6-readline, php8.6-curl, php8.6-sqlite3, php8.6-fileinfo, php8.6-intl
