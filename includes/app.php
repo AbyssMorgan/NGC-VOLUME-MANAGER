@@ -29,6 +29,7 @@ $required = [
 	'curl',
 	'sqlite3',
 	'fileinfo',
+	'intl',
 ];
 foreach($required as $require){
 	if(!in_array($require, $extensions)){
