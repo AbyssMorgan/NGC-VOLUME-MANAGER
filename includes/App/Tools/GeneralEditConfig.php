@@ -78,14 +78,14 @@ final class GeneralEditConfig extends Tool {
 				["[T4] Open errors log:", $config->get('OPEN_LOG_ERROR') ? 'YES' : 'NO'],
 			];
 
-			if($this->core->get_system_type() == SYSTEM_TYPE_LINUX){
+			if(\in_array($this->core->get_system_type(), [SYSTEM_TYPE_LINUX, SYSTEM_TYPE_MACOS])){
 				$config_data_table[] = ["[U1] Open file binary:", $config->get('OPEN_FILE_BINARY', 'None')];
 			}
 
 			$this->core->clear(true);
 			$this->core->echo("Config:");
 			$this->core->print_data_table($this->core->get_data_table($config_data_table));
-			if($this->core->get_system_type() == SYSTEM_TYPE_LINUX){
+			if(\in_array($this->core->get_system_type(), [SYSTEM_TYPE_LINUX, SYSTEM_TYPE_MACOS])){
 				$this->core->echo("[U2] Volume search folders:");
 				$this->core->print_data_table($this->core->get_data_table($search_folders_data_table));
 			}
