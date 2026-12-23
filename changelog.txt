@@ -1,3 +1,10 @@
+v2.8.2:
+- Added interactive operation confirmations for volume copy, volume move, trash cleanup, backup make, and backup compact
+- Added HTTP3 support
+- Changed user agent in requests
+- Fixed MacOS settings
+- Fixed abort operation for abort all operations
+
 v2.8.1:
 - Fixed Core for PHP 8.6
 
