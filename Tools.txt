@@ -16,6 +16,7 @@ VolumeEditConfig         | NO  | YES         |          |
 VolumeGetList            | YES | YES         | JSON     |
 VolumeGetPath            | YES | NO          | JSON     |
 VolumeIdentify           | YES | NO          | JSON     |
+VolumeListFiles          | YES | YES         | STREAM   |
 VolumeRegister           | NO  | YES         |          |
 VolumeSendStatus         | YES | YES         | JSON     |
 VolumeStatistic          | YES | YES         | JSON     |

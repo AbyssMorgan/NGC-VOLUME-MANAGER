@@ -1,7 +1,7 @@
 <?php
 
 /**
- * NGC-VOLUME-MANAGER v2.8.1 - Component
+ * NGC-VOLUME-MANAGER v2.8.2 - Component
  *
  * © 2026 Abyss Morgan
  *
@@ -37,6 +37,7 @@ use App\Tools\VolumeEditConfig;
 use App\Tools\VolumeGetList;
 use App\Tools\VolumeGetPath;
 use App\Tools\VolumeIdentify;
+use App\Tools\VolumeListFiles;
 use App\Tools\VolumeRegister;
 use App\Tools\VolumeSendStatus;
 use App\Tools\VolumeStatistic;
@@ -68,7 +69,7 @@ final class VolumeManager extends Core {
 	 * Application version.
 	 * @var string
 	 */
-	public string $version = "2.8.1";
+	public string $version = "2.8.2";
 
 	/**
 	 * Application data directory path.
@@ -380,6 +381,7 @@ final class VolumeManager extends Core {
 		$this->register_tool_cli(VolumeGetList::get_cli());
 		$this->register_tool_cli(VolumeGetPath::get_cli());
 		$this->register_tool_cli(VolumeIdentify::get_cli());
+		$this->register_tool_cli(VolumeListFiles::get_cli());
 		$this->register_tool_cli(VolumeSendStatus::get_cli());
 		$this->register_tool_cli(VolumeStatistic::get_cli());
 		$this->register_tool_cli(VolumeStatisticOffline::get_cli());
@@ -546,6 +548,7 @@ final class VolumeManager extends Core {
 			'V10' => ['name' => VolumeSendStatus::TOOL_NAME, 'class' => VolumeSendStatus::class],
 			'V11' => ['name' => VolumeGetList::TOOL_NAME, 'class' => VolumeGetList::class],
 			'V12' => ['name' => VolumeCleanupTrash::TOOL_NAME, 'class' => VolumeCleanupTrash::class],
+			'V13' => ['name' => VolumeListFiles::TOOL_NAME, 'class' => VolumeListFiles::class],
 
 			'B1' => ['name' => BackupEditConfig::TOOL_NAME, 'class' => BackupEditConfig::class],
 			'B2' => ['name' => BackupMake::TOOL_NAME, 'class' => BackupMake::class],

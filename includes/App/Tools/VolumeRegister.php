@@ -1,7 +1,7 @@
 <?php
 
 /**
- * NGC-VOLUME-MANAGER v2.8.1 - Component
+ * NGC-VOLUME-MANAGER v2.8.2 - Component
  *
  * © 2026 Abyss Morgan
  *

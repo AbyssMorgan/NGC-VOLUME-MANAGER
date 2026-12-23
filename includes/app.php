@@ -1,7 +1,7 @@
 <?php
 
 /**
- * NGC-VOLUME-MANAGER v2.8.1 - Component
+ * NGC-VOLUME-MANAGER v2.8.2 - Component
  *
  * © 2026 Abyss Morgan
  *
@@ -66,6 +66,7 @@ $includes = [
 	'App/Tools/VolumeGetList.php',
 	'App/Tools/VolumeGetPath.php',
 	'App/Tools/VolumeIdentify.php',
+	'App/Tools/VolumeListFiles.php',
 	'App/Tools/VolumeRegister.php',
 	'App/Tools/VolumeSendStatus.php',
 	'App/Tools/VolumeStatistic.php',
