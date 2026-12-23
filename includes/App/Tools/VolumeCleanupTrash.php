@@ -100,6 +100,7 @@ final class VolumeCleanupTrash extends Tool {
 			if($days === false) return false;
 			break;
 		}
+		if(!$this->core->get_confirm("Start operation (Y/N): ")) return false;
 		foreach($this->core->manager->get_volumes(true) as $volume){
 			$this->execute($volume->path, $volume->config, $days);
 		}

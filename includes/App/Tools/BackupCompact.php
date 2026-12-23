@@ -99,6 +99,7 @@ final class BackupCompact extends Tool {
 		while(true){
 			$ini = $this->core->manager->select_backup("Profile: ", false);
 			if($ini === false) return false;
+			if(!$this->core->get_confirm("Start operation (Y/N): ")) return false;
 			$this->execute($ini);
 			$this->core->clear(true);
 			$this->core->init_logs();

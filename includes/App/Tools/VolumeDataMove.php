@@ -156,10 +156,14 @@ final class VolumeDataMove extends Tool {
 
 		if($run_options->use_custom_include){
 			$run_options->include_file = $this->core->get_input_file("Include file: ", true);
+			if($run_options->include_file === false) return false;
 		}
 		if($run_options->use_custom_exclude){
 			$run_options->exclude_file = $this->core->get_input_file("Exclude file: ", true);
+			if($run_options->exclude_file === false) return false;
 		}
+
+		if(!$this->core->get_confirm("Start operation (Y/N): ")) return false;
 
 		return $this->execute($path_source, $path_destination, $run_options);
 	}
