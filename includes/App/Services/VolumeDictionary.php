@@ -92,7 +92,7 @@ final class VolumeDictionary {
 		CURL_HTTP_VERSION_1_0 => 'HTTP 1.0',
 		CURL_HTTP_VERSION_1_1 => 'HTTP 1.1',
 		CURL_HTTP_VERSION_2 => 'HTTP 2.0',
-		// CURL_HTTP_VERSION_3 => 'HTTP 3.0',
+		CURL_HTTP_VERSION_3 => 'HTTP 3.0',
 	];
 
 	/**
