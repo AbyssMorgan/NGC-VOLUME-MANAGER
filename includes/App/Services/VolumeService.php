@@ -207,12 +207,14 @@ final class VolumeService {
 	 */
 	public function __construct(VolumeManager $core){
 		$pid = \getmypid();
+		$os_name = \php_uname();
 		$this->core = $core;
 		$this->folder_process = $this->core->get_path("{$this->core->app_data}/process");
 		$this->folder_abort = $this->core->get_path("{$this->core->app_data}/abort");
 		$this->file_process = $this->core->get_path("{$this->folder_process}/$pid.operation");
 		$this->file_abort = $this->core->get_path("{$this->folder_abort}/$pid");
 		$this->request = new Request(false, [], [], $this->core->config->get('HTTP_VERSION'));
+		$this->request->set_option(CURLOPT_USERAGENT, "{$this->core->app_code}/{$this->core->version} ($os_name)");
 		$this->cache_volume_path = new IniFile($this->core->get_path("{$this->core->app_data}/cache_volume_path.ini"), true);
 		$this->cache_volume_name = new IniFile($this->core->get_path("{$this->core->app_data}/cache_volume_name.ini"), true);
 		if(isset($search_folders)){
