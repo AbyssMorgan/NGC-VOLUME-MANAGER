@@ -72,7 +72,6 @@ final class GeneralAbortOperation extends Tool {
 			[$operation_type, $operation_name] = \explode(";", \strtolower(\file_get_contents($task)), 2);
 			if(($operation_type == $search_operation_type || $search_operation_type == 'all') && ($operation_name == $search_operation_name || $search_operation_name == 'all')){
 				$process_ids[] = \pathinfo($task, PATHINFO_FILENAME);
-				break;
 			}
 		}
 		return $this->execute($process_ids);
@@ -158,7 +157,7 @@ final class GeneralAbortOperation extends Tool {
 		if($this->core->interactive){
 			$this->core->pause("Operation done, press any key to back to select task");
 		} elseif($this->core->json){
-			$this->core->json(['errors' => true, 'messages' => \implode("\r\n", $errors)]);
+			$this->core->json(['errors' => !empty($errors), 'messages' => \implode("\r\n", $errors)]);
 		} else {
 			$this->core->echo("Operation done");
 		}
