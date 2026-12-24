@@ -7,7 +7,7 @@ NGC Volume Manager can be run as a command-line program on Windows / Linux / Mac
 - [Wiki](https://github.com/AbyssMorgan/NGC-VOLUME-MANAGER/wiki)
 
 #### Requirements (Windows)
-- Operating system: Windows 7, 8, 8.1, 10, 11
+- Operating system: Windows 10-11, Windows Server 2016-2025
 - Microsoft Visual C++ Redistributable for Visual Studio 2019
 - NGC UTILITIES v1.5.0
 
